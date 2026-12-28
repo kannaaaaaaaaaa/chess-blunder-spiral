@@ -1,0 +1,12 @@
+/data/
+/tables/
+/figures/
+/lag_results/
+/lichess_db_standard_rated_2026-09.pgn/
+*.pgn
+*.zst
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+.env*
